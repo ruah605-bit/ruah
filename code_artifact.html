@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>한화시스템 신규 방산사업 진출 전략 인포그래픽</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Sans KR & Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans KR"', 'Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        hanwha: {
+                            orange: '#F37321',
+                            darkOrange: '#D95D0E',
+                            navy: '#0F172A',
+                            slate: '#1E293B',
+                            light: '#F8FAFC'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #F1F5F9;
+            color: #0F172A;
+            overflow-x: hidden;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+            box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.05), 0 8px 10px -6px rgba(15, 23, 42, 0.01);
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #0F172A 0%, #1E293B 60%, #291D18 100%);
+        }
+        .progress-bar-fill {
+            transition: width 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .tab-active {
+            border-bottom: 3px solid #F37321;
+            color: #F37321;
+            font-weight: 700;
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F1F5F9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #CBD5E1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94A3B8;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-hanwha-orange selection:text-white">
+
+    <!-- Top Navigation / Disclaimer Banner -->
+    <div class="bg-slate-900 text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-2">
+                <span class="inline-block w-2 h-2 rounded-full bg-hanwha-orange animate-pulse"></span>
+                <span><strong>전략 분석 인포그래픽</strong> | 한화시스템 기업 조사 및 글로벌 방산시장 심층보고서 기반</span>
+            </div>
+            <div class="text-slate-400 text-[11px]">
+                * 본 자료의 전략·로드맵 및 평가는 공개자료 기반 정성적 추측이며 공식 확정 사업계획이 아닙니다.
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="gradient-bg text-white pt-12 pb-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+        <!-- Decorative Background Elements -->
+        <div class="absolute top-0 right-0 -mt-20 -mr-20 w-96 h-96 bg-hanwha-orange opacity-10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 -mb-20 -ml-20 w-80 h-80 bg-blue-500 opacity-10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-hanwha-orange text-xs font-bold tracking-wider uppercase mb-4">
+                <i class="fa-solid fa-shield-halved"></i> Defense Strategy & Digital Transformation
+            </div>
+            <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight mb-4">
+                한화시스템 신규 방산사업<br class="sm:hidden"> <span class="text-hanwha-orange">진출 전략 인포그래픽</span>
+            </h1>
+            <p class="text-slate-300 text-base sm:text-lg max-w-3xl leading-relaxed mb-8">
+                단순한 '무기체계 제조사'를 넘어, 레이다·CMS·C4I·위성 등 하드웨어와 AI·MRO·MES·시뮬레이션을 연결하는 
+                <strong class="text-white underline decoration-hanwha-orange decoration-2 underline-offset-4">방산 디지털 수명주기 솔루션 사업자</strong>로의 도약 전략
+            </p>
+
+            <!-- Core KPI Cards (2026 기준) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
+                <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-5 hover:bg-white/15 transition">
+                    <div class="flex justify-between items-start mb-2">
+                        <span class="text-slate-300 text-xs font-medium">방산 매출 비중 (2026.1~9)</span>
+                        <i class="fa-solid fa-chart-pie text-hanwha-orange"></i>
+                    </div>
+                    <div class="text-3xl font-black text-white">75.7<span class="text-lg font-normal text-slate-300">%</span></div>
+                    <div class="text-[11px] text-slate-400 mt-2">핵심 캐시카우 및 성장 견인*</div>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-5 hover:bg-white/15 transition">
+                    <div class="flex justify-between items-start mb-2">
+                        <span class="text-slate-300 text-xs font-medium">방산 수주잔고 비중 (2026.1~9)</span>
+                        <i class="fa-solid fa-file-contract text-emerald-400"></i>
+                    </div>
+                    <div class="text-3xl font-black text-white">94.7<span class="text-lg font-normal text-slate-300">%</span></div>
+                    <div class="text-[11px] text-slate-400 mt-2">압도적 중장기 일감 확보*</div>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-5 hover:bg-white/15 transition">
+                    <div class="flex justify-between items-start mb-2">
+                        <span class="text-slate-300 text-xs font-medium">연구개발비 비중 (2026.1~9)</span>
+                        <i class="fa-solid fa-microchip text-sky-400"></i>
+                    </div>
+                    <div class="text-3xl font-black text-white">20.90<span class="text-lg font-normal text-slate-300">%</span></div>
+                    <div class="text-[11px] text-slate-400 mt-2">미래 기술 선제적 투자 지속*</div>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-5 hover:bg-white/15 transition">
+                    <div class="flex justify-between items-start mb-2">
+                        <span class="text-slate-300 text-xs font-medium">글로벌 군사비 (SIPRI 2025)</span>
+                        <i class="fa-solid fa-globe text-amber-400"></i>
+                    </div>
+                    <div class="text-3xl font-black text-white">$2.88<span class="text-lg font-normal text-slate-300">조</span></div>
+                    <div class="text-[11px] text-emerald-300 mt-2"><i class="fa-solid fa-arrow-trend-up"></i> 실질 2.9% 증가 (NATO 표준 강화)</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-10 pb-20 space-y-12 relative z-20">
+
+        <!-- Section 1: 전략적 패러다임 전환 (심층조사 핵심 수정 판단) -->
+        <section class="glass-card rounded-3xl p-6 sm:p-8">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-200 pb-5 mb-6">
+                <div>
+                    <span class="text-hanwha-orange font-bold text-xs uppercase tracking-wider">Strategic Shift</span>
+                    <h2 class="text-2xl font-extrabold text-slate-900 mt-1">기존 역량 기반의 3대 핵심 사업 재정의</h2>
+                </div>
+                <p class="text-sm text-slate-500 max-w-md">
+                    완전한 백지상태의 신규 진입이 아닌, <strong class="text-slate-700">2026년 현재 보유한 인프라와 솔루션(TOMMS, 제주우주센터, ICT 스마트팩토리)</strong>의 가치사슬 확장 전략입니다.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200/80 flex flex-col justify-between relative overflow-hidden group hover:border-hanwha-orange transition">
+                    <div class="absolute top-0 right-0 bg-hanwha-orange text-white text-[10px] font-bold px-3 py-1 rounded-bl-xl">
+                        1순위 (95점)
+                    </div>
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-orange-100 text-hanwha-orange flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-cubes"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-3">국방 디지털 수명주기 플랫폼</h3>
+                        
+                        <div class="space-y-3 text-sm">
+                            <div class="bg-white p-3 rounded-xl border border-slate-200">
+                                <span class="text-[11px] font-bold text-slate-400 block mb-1">AS-IS (현재 역량)</span>
+                                <p class="text-slate-700 font-medium">자체 MRO 솔루션 <strong>TOMMS</strong> 기반 군위성통신체계 PBL 구축 (예방정비·수요예측)</p>
+                            </div>
+                            <div class="flex justify-center text-hanwha-orange">
+                                <i class="fa-solid fa-arrow-down"></i>
+                            </div>
+                            <div class="bg-orange-50/70 p-3 rounded-xl border border-orange-200">
+                                <span class="text-[11px] font-bold text-hanwha-orange block mb-1">TO-BE (확장 전략 · 추측)</span>
+                                <p class="text-slate-800 font-semibold">다종 무기체계의 <strong>개발·시험(MBSE/M&S)·운용·정비</strong>를 아우르는 통합 디지털 트윈 플랫폼</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200/80 flex flex-col justify-between relative overflow-hidden group hover:border-blue-500 transition">
+                    <div class="absolute top-0 right-0 bg-blue-600 text-white text-[10px] font-bold px-3 py-1 rounded-bl-xl">
+                        2순위 (86점)
+                    </div>
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-satellite"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-3">위성 ISR 데이터·AI 서비스</h3>
+                        
+                        <div class="space-y-3 text-sm">
+                            <div class="bg-white p-3 rounded-xl border border-slate-200">
+                                <span class="text-[11px] font-bold text-slate-400 block mb-1">AS-IS (현재 역량)</span>
+                                <p class="text-slate-700 font-medium">제주우주센터 SAR 위성 제조 인프라 및 EO·SAR 영상 판독 <strong>'우주 AI 솔루션'</strong> 공개</p>
+                            </div>
+                            <div class="flex justify-center text-blue-600">
+                                <i class="fa-solid fa-arrow-down"></i>
+                            </div>
+                            <div class="bg-blue-50/70 p-3 rounded-xl border border-blue-200">
+                                <span class="text-[11px] font-bold text-blue-600 block mb-1">TO-BE (확장 전략 · 추측)</span>
+                                <p class="text-slate-800 font-semibold">위성 하드웨어 제조를 넘어 <strong>제조-발사-관제-AI 영상분석 구독형 ISR 서비스</strong>로 밸류체인 확대</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-200/80 flex flex-col justify-between relative overflow-hidden group hover:border-emerald-500 transition">
+                    <div class="absolute top-0 right-0 bg-emerald-600 text-white text-[10px] font-bold px-3 py-1 rounded-bl-xl">
+                        3순위 (85점 · 순위상향)
+                    </div>
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-industry"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 mb-3">방산 특화 스마트팩토리</h3>
+                        
+                        <div class="space-y-3 text-sm">
+                            <div class="bg-white p-3 rounded-xl border border-slate-200">
+                                <span class="text-[11px] font-bold text-slate-400 block mb-1">AS-IS (현재 역량)</span>
+                                <p class="text-slate-700 font-medium">ICT 부문 <strong>MES·IIoT·Vertical AI·WMS</strong> 등 제조혁신 솔루션 상용화 역량 보유</p>
+                            </div>
+                            <div class="flex justify-center text-emerald-600">
+                                <i class="fa-solid fa-arrow-down"></i>
+                            </div>
+                            <div class="bg-emerald-50/70 p-3 rounded-xl border border-emerald-200">
+                                <span class="text-[11px] font-bold text-emerald-600 block mb-1">TO-BE (확장 전략 · 추측)</span>
+                                <p class="text-slate-800 font-semibold">NATO 방산전략(생산확대·공급망 회복력)에 부합하는 <strong>글로벌 방산 유연생산·공동유지 솔루션</strong></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: 신규사업 후보군 정량평가 대시보드 -->
+        <section class="glass-card rounded-3xl p-6 sm:p-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 border-b border-slate-200 pb-5 mb-6">
+                <div>
+                    <span class="text-hanwha-orange font-bold text-xs uppercase tracking-wider">Quantitative Evaluation</span>
+                    <h2 class="text-2xl font-extrabold text-slate-900 mt-1">7대 신규사업 후보군 정량평가 및 우선순위</h2>
+                    <p class="text-sm text-slate-500 mt-1">
+                        공개정보 기반 정성적 전략평가 결과입니다. 가중치 재검증을 통해 <strong>방산 스마트팩토리가 3위(85점)</strong>로 산출되었습니다.
+                    </p>
+                </div>
+                
+                <!-- Weight Pills -->
+                <div class="flex flex-wrap gap-1.5 text-[11px] font-medium">
+                    <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 border border-slate-200">기술적합성 <strong>30%</strong></span>
+                    <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 border border-slate-200">시장성장성 <strong>25%</strong></span>
+                    <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 border border-slate-200">그룹시너지 <strong>20%</strong></span>
+                    <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 border border-slate-200">수익화 <strong>15%</strong></span>
+                    <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 border border-slate-200">진입용이성 <strong>10%</strong></span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Left: Interactive Ranking List (7 cols) -->
+                <div class="lg:col-span-7 space-y-3" id="ranking-container">
+                    <!-- Populated via JS -->
+                </div>
+
+                <!-- Right: Selected Candidate Detail Panel (5 cols) -->
+                <div class="lg:col-span-5 bg-slate-900 text-white rounded-2xl p-6 sticky top-6 shadow-xl">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-xs font-bold uppercase tracking-wider text-hanwha-orange" id="detail-rank-badge">RANK #1</span>
+                        <span class="text-xs text-slate-400">항목을 클릭하여 상세 분석 확인</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2" id="detail-title">국방 디지털 트윈·AI 예지정비/수명주기 플랫폼</h3>
+                    <div class="flex items-baseline gap-3 mb-6 pb-4 border-b border-slate-700">
+                        <span class="text-4xl font-black text-hanwha-orange" id="detail-score">95<span class="text-lg font-normal text-slate-300">점</span></span>
+                        <span class="text-sm text-slate-300" id="detail-raw">(가중평균 4.75 / 5.00)</span>
+                    </div>
+
+                    <!-- Simulated Sub-metrics breakdown -->
+                    <div class="space-y-3 mb-6" id="detail-bars">
+                        <!-- Populated via JS -->
+                    </div>
+
+                    <div class="bg-slate-800/80 rounded-xl p-4 border border-slate-700">
+                        <h4 class="text-xs font-bold text-slate-300 uppercase mb-1.5"><i class="fa-solid fa-lightbulb text-amber-400 mr-1"></i> 핵심 전략 포인트 (추측)</h4>
+                        <p class="text-sm text-slate-200 leading-relaxed" id="detail-desc">
+                            기존 TOMMS MRO 역량과 미 국방부(DoD)의 디지털 엔지니어링(MBSE/M&S) 확산 트렌드가 결합된 최우선 확장 영역입니다. 무기체계 전 수명주기 데이터 Lock-in 효과를 창출합니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: 글로벌 방산 시장 환경 & Value Chain Integration -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <!-- Market Environment -->
+            <section class="glass-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between">
+                <div>
+                    <span class="text-hanwha-orange font-bold text-xs uppercase tracking-wider">Global Macro Environment</span>
+                    <h2 class="text-xl font-extrabold text-slate-900 mt-1 mb-6">글로벌 방산 트렌드 및 정책적 뒷받침</h2>
+                    
+                    <div class="space-y-4">
+                        <div class="flex gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                            <div class="w-10 h-10 rounded-xl bg-slate-900 text-white flex items-center justify-center shrink-0 font-bold text-sm">
+                                SIPRI
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">세계 군사비 역대 최고치 경신 (2025년)</h4>
+                                <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                                    글로벌 군사비 지출 <strong>2조 8,870억 달러(실질 +2.9%)</strong> 기록. 지정학적 위기 고조에 따른 무기체계 현대화 및 후속군수지원 수요 급증.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                            <div class="w-10 h-10 rounded-xl bg-blue-900 text-white flex items-center justify-center shrink-0 font-bold text-xs">
+                                NATO
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">2026 방위산업 전략: 생산·공급망·상호운용성</h4>
+                                <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                                    생산량 확대, 유연한 생산시설 구축, 공급망 회복력 및 공동생산·공동유지(Joint Sustainment) 강조 → <strong>방산 스마트팩토리 및 디지털 표준</strong> 수요 직결.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                            <div class="w-10 h-10 rounded-xl bg-indigo-900 text-white flex items-center justify-center shrink-0 font-bold text-xs">
+                                DoD
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">미국 국방부 디지털 엔지니어링 의무화 확산</h4>
+                                <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                                    획득체계 전반에 <strong>MBSE(모델기반 시스템엔지니어링)</strong>와 <strong>M&S(모델링·시뮬레이션)</strong> 기반 가상시험 확대를 공식화하여 디지털 트윈 시장 개화.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- End-to-End Digital Lifecycle Vision -->
+            <section class="glass-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between bg-gradient-to-br from-white to-orange-50/40">
+                <div>
+                    <span class="text-hanwha-orange font-bold text-xs uppercase tracking-wider">Final Strategic Vision</span>
+                    <h2 class="text-xl font-extrabold text-slate-900 mt-1 mb-2">최종 전략 결론: 방산 디지털 솔루션 사업자</h2>
+                    <p class="text-xs text-slate-500 mb-6">
+                        물리적 무기체계(레이다·CMS·C4I·위성)와 소프트웨어(AI·MRO·MES·시뮬레이션)의 완전한 결합 (전략적 제안 · 추측)
+                    </p>
+
+                    <!-- Lifecycle Diagram -->
+                    <div class="relative py-4">
+                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                            <div class="bg-white p-3.5 rounded-2xl border border-slate-200 shadow-sm text-center relative">
+                                <div class="w-8 h-8 mx-auto rounded-full bg-slate-100 text-slate-700 flex items-center justify-center text-xs font-bold mb-2">01</div>
+                                <div class="font-bold text-slate-900 text-sm">설계 (Design)</div>
+                                <div class="text-[11px] text-slate-500 mt-0.5">MBSE 기반 디지털 설계</div>
+                            </div>
+                            <div class="bg-white p-3.5 rounded-2xl border border-slate-200 shadow-sm text-center">
+                                <div class="w-8 h-8 mx-auto rounded-full bg-slate-100 text-slate-700 flex items-center justify-center text-xs font-bold mb-2">02</div>
+                                <div class="font-bold text-slate-900 text-sm">시험 (Test)</div>
+                                <div class="text-[11px] text-slate-500 mt-0.5">M&S 가상시험·검증</div>
+                            </div>
+                            <div class="bg-white p-3.5 rounded-2xl border border-emerald-200 shadow-sm text-center">
+                                <div class="w-8 h-8 mx-auto rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-bold mb-2">03</div>
+                                <div class="font-bold text-slate-900 text-sm">생산 (Produce)</div>
+                                <div class="text-[11px] text-emerald-600 font-medium mt-0.5">방산 스마트팩토리(MES)</div>
+                            </div>
+                            <div class="bg-white p-3.5 rounded-2xl border border-blue-200 shadow-sm text-center">
+                                <div class="w-8 h-8 mx-auto rounded-full bg-blue-100 text-blue-700 flex items-center justify-center text-xs font-bold mb-2">04</div>
+                                <div class="font-bold text-slate-900 text-sm">운용 (Operate)</div>
+                                <div class="text-[11px] text-blue-600 font-medium mt-0.5">C4I·위성 ISR AI 분석</div>
+                            </div>
+                            <div class="bg-white p-3.5 rounded-2xl border border-orange-200 shadow-sm text-center">
+                                <div class="w-8 h-8 mx-auto rounded-full bg-orange-100 text-hanwha-orange flex items-center justify-center text-xs font-bold mb-2">05</div>
+                                <div class="font-bold text-slate-900 text-sm">정비 (Maintain)</div>
+                                <div class="text-[11px] text-hanwha-orange font-medium mt-0.5">TOMMS AI 예지정비</div>
+                            </div>
+                            <div class="bg-white p-3.5 rounded-2xl border border-purple-200 shadow-sm text-center">
+                                <div class="w-8 h-8 mx-auto rounded-full bg-purple-100 text-purple-700 flex items-center justify-center text-xs font-bold mb-2">06</div>
+                                <div class="font-bold text-slate-900 text-sm">성능개량 (Upgrade)</div>
+                                <div class="text-[11px] text-purple-600 font-medium mt-0.5">운용데이터 피드백 루프</div>
+                            </div>
+                        </div>
+
+                        <!-- Bottom Summary Banner -->
+                        <div class="mt-5 p-4 rounded-2xl bg-slate-900 text-white flex items-center justify-between gap-4">
+                            <div class="flex items-center gap-3">
+                                <i class="fa-solid fa-arrows-spin text-hanwha-orange text-2xl"></i>
+                                <div>
+                                    <div class="text-xs text-slate-400">핵심 경쟁우위 (Core Moat)</div>
+                                    <div class="text-sm font-bold">전 수명주기 단일 데이터 파이프라인 통합 관리</div>
+                                </div>
+                            </div>
+                            <span class="hidden sm:inline-block px-3 py-1 rounded-full bg-hanwha-orange/20 text-hanwha-orange text-xs font-bold border border-hanwha-orange/30">
+                                Lock-in 효과 극대화
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Section 4: 2027~2035 중장기 실행 로드맵 -->
+        <section class="glass-card rounded-3xl p-6 sm:p-8">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-200 pb-5 mb-6">
+                <div>
+                    <span class="text-hanwha-orange font-bold text-xs uppercase tracking-wider">2027 – 2035 Roadmap (추측)</span>
+                    <h2 class="text-2xl font-extrabold text-slate-900 mt-1">단계별 신규 방산사업 확장 로드맵</h2>
+                </div>
+                <span class="text-xs text-slate-500 bg-slate-100 px-3 py-1.5 rounded-lg">
+                    * 공개자료 기반 전략적 시나리오 (추측입니다)
+                </span>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Phase 1 -->
+                <div class="relative p-6 rounded-2xl bg-white border-2 border-slate-200 hover:border-hanwha-orange transition">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-full bg-slate-900 text-white text-xs font-bold">Phase 1 : 2027 – 2029</span>
+                        <span class="text-xs font-bold text-hanwha-orange">기반 고도화 · 국내 실증</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3">핵심 솔루션 다종 체계 확산</h3>
+                    <ul class="space-y-2.5 text-sm text-slate-600">
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-check text-hanwha-orange mt-1 text-xs"></i>
+                            <span><strong>TOMMS 확장:</strong> 군위성통신체계 외 레이다·함정 CMS 등으로 AI 예지정비(PBL) 적용 확대</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-check text-hanwha-orange mt-1 text-xs"></i>
+                            <span><strong>우주 AI 상용화:</strong> 제주우주센터 SAR 위성군 운용 및 EO·SAR 융합 분석 서비스 본격화</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-check text-hanwha-orange mt-1 text-xs"></i>
+                            <span><strong>그룹사 스마트팩토리:</strong> 한화에어로스페이스·오션 등 그룹 방산 생산라인 MES·AI 고도화</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Phase 2 -->
+                <div class="relative p-6 rounded-2xl bg-white border-2 border-slate-200 hover:border-blue-600 transition">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-full bg-blue-600 text-white text-xs font-bold">Phase 2 : 2030 – 2032</span>
+                        <span class="text-xs font-bold text-blue-600">플랫폼 통합 · 수출 패키지화</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3">디지털 트윈·글로벌 패키지 수출</h3>
+                    <ul class="space-y-2.5 text-sm text-slate-600">
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-check text-blue-600 mt-1 text-xs"></i>
+                            <span><strong>디지털 수명주기 플랫폼:</strong> MBSE/M&S 가상시험과 실제 운용·MRO 데이터 실시간 연동</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-check text-blue-600 mt-1 text-xs"></i>
+                            <span><strong>K-방산 수출 동반진출:</strong> 해외 무기 수출 시 '현지 스마트팩토리 + 디지털 MRO' 패키지 공급</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-check text-blue-600 mt-1 text-xs"></i>
+                            <span><strong>무인 해양·사이버 연계:</strong> 해양 유·무인 복합체계(MUM-T) 운용지원 및 국방 클라우드 보안 강화</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Phase 3 -->
+                <div class="relative p-6 rounded-2xl bg-white border-2 border-slate-200 hover:border-emerald-600 transition">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="px-3 py-1 rounded-full bg-emerald-600 text-white text-xs font-bold">Phase 3 : 2033 – 2035</span>
+                        <span class="text-xs font-bold text-emerald-600">글로벌 표준 · 구독형 생태계</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3">글로벌 방산 디지털 플랫폼 리더</h3>
+                    <ul class="space-y-2.5 text-sm text-slate-600">
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-check text-emerald-600 mt-1 text-xs"></i>
+                            <span><strong>NATO·동맹국 표준 연동:</strong> 다국적 공동유지(Joint Sustainment) 및 상호운용 디지털 표준 주도</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-check text-emerald-600 mt-1 text-xs"></i>
+                            <span><strong>SaaS/DaaS 수익모델 정착:</strong> 위성 ISR 데이터 구독 및 AI 예지정비 플랫폼 기반 반복 매출 극대화</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fa-solid fa-check text-emerald-600 mt-1 text-xs"></i>
+                            <span><strong>자율형 전장 생태계:</strong> 우주-공중-지상-해양 전 영역 초연결 지휘통제 및 자율 정비 실현</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer: Data Verification & Limitations -->
+        <footer class="bg-slate-200/70 rounded-2xl p-6 text-xs text-slate-600 border border-slate-300/80">
+            <div class="flex flex-col md:flex-row justify-between gap-4">
+                <div class="space-y-1.5">
+                    <div class="font-bold text-slate-800 flex items-center gap-1.5">
+                        <i class="fa-solid fa-circle-info text-slate-500"></i> 자료 출처 및 분석 한계 안내
+                    </div>
+                    <p>• <strong>1차 자료 및 교차검증:</strong> 한화시스템 기업 조사 보고서, 글로벌 방산시장 통합 심층보고서, 한화시스템 공식 자료(TOMMS, 제주우주센터, 우주 AI 솔루션), SIPRI(2025), NATO(2026 방위산업 전략), 미 국방부(DoD) 공개자료.</p>
+                    <p>• <strong>데이터 유의사항:</strong> 2026년 1~9월 실적 비중(방산 매출 75.7%, 수주잔고 94.7%, R&D 비중 20.90%)은 첨부 보고서 기준이며, DART 원문 직접 대조가 일부 미완료된 수치입니다.</p>
+                    <p>• <strong>면책 조항:</strong> 신규사업 평가 점수, 전략 방향 및 2027~2035 로드맵은 공개정보를 바탕으로 작성된 <strong>정성적 전략 제안(추측)</strong>이며, 구체적 시장규모 및 내부 투자계획 등은 확인할 수 없습니다.</p>
+                </div>
+                <div class="shrink-0 flex items-end">
+                    <span class="text-slate-400 font-mono">Generated for Strategic Analysis</span>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+
+    <script>
+        // 후보군 정량평가 데이터 (보고서 검증 수치 반영)
+        const candidates = [
+            {
+                rank: 1,
+                name: "국방 디지털 트윈·AI 예지정비/수명주기 플랫폼",
+                weighted: 4.75,
+                score: 95,
+                badge: "최우선 확장",
+                color: "bg-hanwha-orange",
+                textColor: "text-hanwha-orange",
+                metrics: [
+                    { label: "기존 기술 적합성 (30%)", val: 98 },
+                    { label: "시장 성장성 (25%)", val: 95 },
+                    { label: "그룹 시너지 (20%)", val: 96 },
+                    { label: "수익화 가능성 (15%)", val: 92 },
+                    { label: "진입 용이성 (10%)", val: 90 }
+                ],
+                desc: "2026년 군위성통신체계 PBL에 적용된 자체 MRO 솔루션 'TOMMS' 역량을 다종 무기체계의 설계(MBSE)·가상시험(M&S)·운용·정비 전 수명주기로 확장하는 최우선 전략 사업입니다. (추측)"
+            },
+            {
+                rank: 2,
+                name: "위성 데이터·AI 서비스 (ISR 가치사슬 확장)",
+                weighted: 4.30,
+                score: 86,
+                badge: "핵심 성장동력",
+                color: "bg-blue-600",
+                textColor: "text-blue-600",
+                metrics: [
+                    { label: "기존 기술 적합성 (30%)", val: 88 },
+                    { label: "시장 성장성 (25%)", val: 92 },
+                    { label: "그룹 시너지 (20%)", val: 85 },
+                    { label: "수익화 가능성 (15%)", val: 80 },
+                    { label: "진입 용이성 (10%)", val: 78 }
+                ],
+                desc: "제주우주센터의 SAR 위성 제조 인프라와 2026년 공개된 '우주 AI 솔루션'을 결합해, 단순 위성 제조를 넘어 발사·관제·AI 영상분석 구독형 ISR 서비스로 고부가가치화하는 전략입니다. (추측)"
+            },
+            {
+                rank: 3,
+                name: "방산 특화 스마트팩토리 (재계산 순위 상향)",
+                weighted: 4.25,
+                score: 85,
+                badge: "순위 상향 (5위→3위)",
+                color: "bg-emerald-600",
+                textColor: "text-emerald-600",
+                metrics: [
+                    { label: "기존 기술 적합성 (30%)", val: 90 },
+                    { label: "시장 성장성 (25%)", val: 84 },
+                    { label: "그룹 시너지 (20%)", val: 88 },
+                    { label: "수익화 가능성 (15%)", val: 80 },
+                    { label: "진입 용이성 (10%)", val: 75 }
+                ],
+                desc: "동일 가중치 재검증 결과 85점으로 3위에 올랐습니다. 한화시스템 ICT의 MES·IIoT·Vertical AI 역량과 NATO의 2026 방산전략(생산확대·공급망 회복력·공동유지) 수요가 정확히 일치합니다. (추측)"
+            },
+            {
+                rank: 4,
+                name: "무인 해양 운영지원 (유·무인 복합체계)",
+                weighted: 4.20,
+                score: 84,
+                badge: "그룹 시너지",
+                color: "bg-cyan-600",
+                textColor: "text-cyan-600",
+                metrics: [
+                    { label: "기존 기술 적합성 (30%)", val: 85 },
+                    { label: "시장 성장성 (25%)", val: 88 },
+                    { label: "그룹 시너지 (20%)", val: 90 },
+                    { label: "수익화 가능성 (15%)", val: 76 },
+                    { label: "진입 용이성 (10%)", val: 72 }
+                ],
+                desc: "기존 함정 전투체계(CMS)·해양 센서 역량 및 한화오션과의 그룹 시너지를 바탕으로 무인수상정·무인잠수정(USV/UUV)의 지휘통제 및 자율운항 지원 솔루션을 공급하는 방향입니다. (추측)"
+            },
+            {
+                rank: 5,
+                name: "국방 사이버·클라우드 (전장 초연결 보안)",
+                weighted: 4.10,
+                score: 82,
+                badge: "기반 인프라",
+                color: "bg-indigo-600",
+                textColor: "text-indigo-600",
+                metrics: [
+                    { label: "기존 기술 적합성 (30%)", val: 86 },
+                    { label: "시장 성장성 (25%)", val: 85 },
+                    { label: "그룹 시너지 (20%)", val: 78 },
+                    { label: "수익화 가능성 (15%)", val: 78 },
+                    { label: "진입 용이성 (10%)", val: 76 }
+                ],
+                desc: "C4I 및 국방 ICT 구축 경험을 토대로 전장 데이터 통합을 위한 국방 전용 클라우드, 제로트러스트 보안 및 사이버 방호 체계를 구축하는 필수 기반 사업입니다. (추측)"
+            },
+            {
+                rank: 6,
+                name: "전자부품·소재 제조 (국산화 및 내재화)",
+                weighted: 3.15,
+                score: 63,
+                badge: "선별적 추진",
+                color: "bg-slate-500",
+                textColor: "text-slate-600",
+                metrics: [
+                    { label: "기존 기술 적합성 (30%)", val: 65 },
+                    { label: "시장 성장성 (25%)", val: 68 },
+                    { label: "그룹 시너지 (20%)", val: 65 },
+                    { label: "수익화 가능성 (15%)", val: 55 },
+                    { label: "진입 용이성 (10%)", val: 52 }
+                ],
+                desc: "레이다·센서용 핵심 반도체 및 소재의 공급망 안정화 측면에서는 의미가 있으나, 대규모 설비투자 부담과 범용 부품 시장의 낮은 수익성으로 인해 핵심 품목 위주 선별 접근이 유리합니다. (추측)"
+            },
+            {
+                rank: 7,
+                name: "UAM 신규 플랫폼 (도심항공교통 기체)",
+                weighted: 2.00,
+                score: 40,
+                badge: "우선순위 후순위",
+                color: "bg-slate-400",
+                textColor: "text-slate-500",
+                metrics: [
+                    { label: "기존 기술 적합성 (30%)", val: 40 },
+                    { label: "시장 성장성 (25%)", val: 50 },
+                    { label: "그룹 시너지 (20%)", val: 42 },
+                    { label: "수익화 가능성 (15%)", val: 25 },
+                    { label: "진입 용이성 (10%)", val: 30 }
+                ],
+                desc: "민간 인증 절차의 장기화, 막대한 초기 자본 투하 및 수익화 시점 불확실성으로 인해 현 시점 방산 중심의 신규 성장 전략에서는 후순위로 배치하는 것이 합리적입니다. (추측)"
+            }
+        ];
+
+        const container = document.getElementById('ranking-container');
+        let selectedRank = 1;
+
+        function renderRankingList() {
+            container.innerHTML = '';
+            candidates.forEach(item => {
+                const isSelected = item.rank === selectedRank;
+                const card = document.createElement('div');
+                card.className = `p-4 rounded-2xl border transition-all cursor-pointer ${
+                    isSelected 
+                    ? 'bg-slate-900 text-white border-slate-900 shadow-lg scale-[1.01]' 
+                    : 'bg-slate-50 hover:bg-white text-slate-900 border-slate-200/80 hover:shadow-md'
+                }`;
+                card.onclick = () => selectCandidate(item.rank);
+
+                card.innerHTML = `
+                    <div class="flex items-center justify-between gap-3 mb-2">
+                        <div class="flex items-center gap-3">
+                            <span class="w-7 h-7 rounded-lg flex items-center justify-center font-black text-sm ${
+                                isSelected ? 'bg-hanwha-orange text-white' : 'bg-slate-200 text-slate-700'
+                            }">${item.rank}</span>
+                            <div>
+                                <div class="font-bold text-sm sm:text-base leading-snug">${item.name}</div>
+                            </div>
+                        </div>
+                        <div class="text-right shrink-0">
+                            <span class="text-lg font-black ${isSelected ? 'text-hanwha-orange' : 'text-slate-900'}">${item.score}점</span>
+                            <span class="block text-[11px] ${isSelected ? 'text-slate-400' : 'text-slate-500'}">${item.weighted.toFixed(2)} / 5</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-full h-2.5 rounded-full overflow-hidden ${isSelected ? 'bg-slate-700' : 'bg-slate-200'}">
+                            <div class="h-full rounded-full ${item.color} progress-bar-fill" style="width: ${item.score}%"></div>
+                        </div>
+                        <span class="text-[10px] font-bold px-2 py-0.5 rounded shrink-0 ${
+                            isSelected ? 'bg-white/10 text-slate-200' : 'bg-slate-200/70 text-slate-600'
+                        }">${item.badge}</span>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function selectCandidate(rank) {
+            selectedRank = rank;
+            const item = candidates.find(c => c.rank === rank);
+            if (!item) return;
+
+            document.getElementById('detail-rank-badge').innerText = `RANK #${item.rank} · ${item.badge}`;
+            document.getElementById('detail-title').innerText = item.name;
+            document.getElementById('detail-score').innerHTML = `${item.score}<span class="text-lg font-normal text-slate-300">점</span>`;
+            document.getElementById('detail-raw').innerText = `(가중평균 ${item.weighted.toFixed(2)} / 5.00)`;
+            document.getElementById('detail-desc').innerText = item.desc;
+
+            const barsContainer = document.getElementById('detail-bars');
+            barsContainer.innerHTML = item.metrics.map(m => `
+                <div>
+                    <div class="flex justify-between text-xs mb-1">
+                        <span class="text-slate-300">${m.label}</span>
+                        <span class="font-bold text-white">${m.val}%</span>
+                    </div>
+                    <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                        <div class="h-full bg-hanwha-orange rounded-full transition-all duration-500" style="width: ${m.val}%"></div>
+                    </div>
+                </div>
+            `).join('');
+
+            renderRankingList();
+        }
+
+        // Initialize on load
+        window.addEventListener('DOMContentLoaded', () => {
+            selectCandidate(1);
+        });
+    </script>
+</body>
+</html>
